@@ -20,7 +20,7 @@
     "axios": "^1.6.2",
     "zod": "^3.22.4",
     "clsx": "^2.1.0",
-    "tailwind-merge": "^2.2.0"
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
